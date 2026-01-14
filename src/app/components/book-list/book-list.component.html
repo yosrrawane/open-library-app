@@ -1,0 +1,23 @@
+<app-search-bar (search)="onSearch($event)"></app-search-bar>
+
+<div class="books-container">
+  <div *ngIf="loading" class="state">Chargement des livres...</div>
+  <div *ngIf="error" class="state error">{{ error }}</div>
+
+  <div class="books-grid" *ngIf="!loading && !error">
+    <div
+      class="book-card"
+      *ngFor="let book of booksList"
+      (click)="openDetails(book)"
+    >
+      <img [src]="getCoverUrl(book)" [alt]="book.title" />
+      <div class="book-info">
+        <h3>{{ book.title }}</h3>
+        <p class="year" *ngIf="book.first_publish_year">
+          Première édition : {{ book.first_publish_year }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+

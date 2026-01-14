@@ -1,0 +1,29 @@
+<div class="details-container" *ngIf="!loading && !error">
+  <button class="back-button" type="button" (click)="goBack()">
+    ← Retour à la liste
+  </button>
+
+  <div class="details-header">
+    <div class="cover-wrapper">
+      <img [src]="getCoverUrl()" [alt]="book?.title" class="cover-image" />
+    </div>
+
+    <div class="title-block">
+      <h2>{{ book?.title }}</h2>
+      <h3 *ngIf="book?.subtitle">{{ book.subtitle }}</h3>
+
+      <p class="year" *ngIf="book?.first_publish_year">
+        Première édition : {{ book.first_publish_year }}
+      </p>
+    </div>
+  </div>
+
+  <section class="description">
+    <h4>Description</h4>
+    <p>{{ getDescription() }}</p>
+  </section>
+</div>
+
+<div *ngIf="loading" class="state">Chargement des détails...</div>
+<div *ngIf="error" class="state error">{{ error }}</div>
+

@@ -1,0 +1,76 @@
+<div class="search-bar">
+  <div class="search-header">
+    <h2>Recherche de livres</h2>
+    <p>Combinez plusieurs critères&nbsp;: titre, auteur, ISBN, mots-clés ou année de première édition.</p>
+  </div>
+
+  <div class="field">
+    <label for="title">Titre du livre</label>
+    <input
+      id="title"
+      type="text"
+      [(ngModel)]="title"
+      placeholder="Ex: Programming in C"
+      (ngModelChange)="onSearch()"
+      (keyup.enter)="onSearch()"
+    />
+  </div>
+
+  <div class="field">
+    <label for="author">Auteur</label>
+    <input
+      id="author"
+      type="text"
+      [(ngModel)]="author"
+      placeholder="Ex: Knuth"
+      (ngModelChange)="onSearch()"
+      (keyup.enter)="onSearch()"
+    />
+  </div>
+
+  <div class="field">
+    <label for="isbn">ISBN</label>
+    <input
+      id="isbn"
+      type="text"
+      [(ngModel)]="isbn"
+      placeholder="Ex: 9780131103627"
+      (ngModelChange)="onSearch()"
+      (keyup.enter)="onSearch()"
+    />
+  </div>
+
+  <div class="field field-wide">
+    <label for="keywords">Mots-clés</label>
+    <input
+      id="keywords"
+      type="text"
+      [(ngModel)]="keywords"
+      placeholder="Ex: algorithms, data structures"
+      (ngModelChange)="onSearch()"
+      (keyup.enter)="onSearch()"
+    />
+  </div>
+
+  <div class="actions">
+    <label for="year">Année de première édition</label>
+    <input
+      id="year"
+      type="number"
+      [(ngModel)]="year"
+      placeholder="Ex: 2000"
+      (ngModelChange)="onSearch()"
+      (keyup.enter)="onSearch()"
+    />
+
+    <div class="buttons">
+      <button type="button" (click)="onSearch()">
+        Rechercher
+      </button>
+      <button type="button" class="secondary" (click)="onClear()">
+        Clear
+      </button>
+    </div>
+  </div>
+</div>
+

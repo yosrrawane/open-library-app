@@ -1,0 +1,103 @@
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: flex-start;
+  margin: 1.75rem auto 1.5rem;
+  max-width: 960px;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.92);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+}
+
+.search-header {
+  flex-basis: 100%;
+  margin-bottom: 0.5rem;
+}
+
+.search-header h2 {
+  margin: 0 0 0.15rem;
+  font-size: 1.1rem;
+  color: #e5e7eb;
+}
+
+.search-header p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 180px;
+}
+
+.field-wide {
+  flex-basis: 100%;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #e5e7eb;
+}
+
+input {
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background-color: #020617;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.actions input {
+  max-width: 200px;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.buttons button {
+  padding: 0.55rem 1.3rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, #0ea5e9, #22c55e);
+  color: #0b1020;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.45);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+}
+
+.buttons button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+  box-shadow: 0 12px 30px rgba(34, 197, 94, 0.55);
+}
+
+.buttons .secondary {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid #4b5563;
+  box-shadow: none;
+}
+
+.buttons .secondary:hover {
+  background-color: rgba(15, 23, 42, 0.7);
+  box-shadow: none;
+}
